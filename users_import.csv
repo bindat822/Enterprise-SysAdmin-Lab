@@ -1,0 +1,4 @@
+FirstName,LastName,Username,OUPath,Department
+John,Doe,jdoe,"OU=IT_Department,OU=Corp_Objects,DC=corp,DC=internal",IT
+Jane,Smith,jsmith,"OU=HR_Department,OU=Corp_Objects,DC=corp,DC=internal",HR
+David,Miller,dmiller,"OU=Sales_Department,OU=Corp_Objects,DC=corp,DC=internal",Sales
